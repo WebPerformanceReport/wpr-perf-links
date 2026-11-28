@@ -1046,34 +1046,46 @@
         ],
         "48": [
             {
-                "title": "Is Zalando ready for Black Friday?",
-                "url": "https://claude.ai/artifact/3JubsrsfphPTUv86UvbjSJ",
-                "domain": "claude"
+                "title": "The beauty of CSS mixins",
+                "url": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
+                "domain": "patrickbrosset"
             },
             {
-                "title": "Is IKEA ready for Black Friday?",
-                "url": "https://claude.ai/artifact/PZaGQJPUbzuKNiy1jRnPN1",
-                "domain": "claude"
+                "title": "From 61% to 94% Adherence with Modern Web Guidance",
+                "url": "https://developer.chrome.com/blog/mwg-with-internal-component",
+                "domain": "chrome"
             },
             {
-                "title": "Is Walmart ready for Black Friday?",
-                "url": "https://claude.ai/artifact/YY124hXPhDedJqNUFMp1m7",
-                "domain": "claude"
+                "title": "Does AI Build Fast Websites?",
+                "url": "https://docs.google.com/presentation/d/1lU6jNl1M4rO2ZK-jSH0Obt7knzNvoZQTKqUNWJ66D-k/edit?usp=sharing",
+                "domain": "google"
             },
             {
-                "title": "Is Target ready for Black Friday?",
-                "url": "https://claude.ai/artifact/AwbApKtDNqgZMzYuFBB61j",
-                "domain": "claude"
+                "title": "Malware Hits Major Brands via Optimizely",
+                "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+                "domain": "report-uri"
+            }
+        ],
+        "49": [
+            {
+                "title": "The beauty of CSS mixins",
+                "url": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
+                "domain": "patrickbrosset"
             },
             {
-                "title": "Is Costco ready for Black Friday?",
-                "url": "https://claude.ai/artifact/4T3REyznSH4t4QEt4g9frd",
-                "domain": "claude"
+                "title": "From 61% to 94% Adherence with Modern Web Guidance",
+                "url": "https://developer.chrome.com/blog/mwg-with-internal-component",
+                "domain": "chrome"
             },
             {
-                "title": "Is SHEIN ready for Black Friday?",
-                "url": "https://claude.ai/artifact/G7DCxtojTz7W211NF5Vzu5",
-                "domain": "claude"
+                "title": "Does AI Build Fast Websites?",
+                "url": "https://docs.google.com/presentation/d/1lU6jNl1M4rO2ZK-jSH0Obt7knzNvoZQTKqUNWJ66D-k/edit?usp=sharing",
+                "domain": "google"
+            },
+            {
+                "title": "Malware Hits Major Brands via Optimizely",
+                "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+                "domain": "report-uri"
             }
         ]
     }

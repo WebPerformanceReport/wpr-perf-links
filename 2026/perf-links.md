@@ -288,3 +288,9 @@ Each entry highlights relevant articles, tools, case studies, and talks from tru
 - ⚡ [Is Target ready for Black Friday?](https://claude.ai/artifact/AwbApKtDNqgZMzYuFBB61j) [claude]
 - ⚡ [Is Costco ready for Black Friday?](https://claude.ai/artifact/4T3REyznSH4t4QEt4g9frd) [claude]
 - ⚡ [Is SHEIN ready for Black Friday?](https://claude.ai/artifact/G7DCxtojTz7W211NF5Vzu5) [claude]
+
+## Week 48
+- ⚡ [The beauty of CSS mixins](https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/) [patrickbrosset]
+- ⚡ [From 61% to 94% Adherence with Modern Web Guidance](https://developer.chrome.com/blog/mwg-with-internal-component) [chrome]
+- ⚡ [Does AI Build Fast Websites?](https://docs.google.com/presentation/d/1lU6jNl1M4rO2ZK-jSH0Obt7knzNvoZQTKqUNWJ66D-k/edit?usp=sharing) [google]
+- ⚡ [Malware Hits Major Brands via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) [report-uri]
