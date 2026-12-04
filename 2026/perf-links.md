@@ -294,3 +294,9 @@ Each entry highlights relevant articles, tools, case studies, and talks from tru
 - ⚡ [From 61% to 94% Adherence with Modern Web Guidance](https://developer.chrome.com/blog/mwg-with-internal-component) [chrome]
 - ⚡ [Does AI Build Fast Websites?](https://docs.google.com/presentation/d/1lU6jNl1M4rO2ZK-jSH0Obt7knzNvoZQTKqUNWJ66D-k/edit?usp=sharing) [google]
 - ⚡ [Malware Hits Major Brands via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) [report-uri]
+
+## Week 49
+- ⚡ [How AI Agents Read and Interact with Your Website](https://blog.agektmr.com/en/2026/11/ai-agent-web-browsing.html) [agektmr]
+- ⚡ [Lovable vs Claude Code: what Google's crawl stats show](https://refineragency.com/insights/lovable-vs-claude-code-crawl-stats) [refineragency]
+- ⚡ [The future of web performance](https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/) [perfplanet]
+- ⚡ [Welcome to the UX Speed Museum](https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/) [perfplanet]

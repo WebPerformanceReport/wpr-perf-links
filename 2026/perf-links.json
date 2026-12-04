@@ -1068,24 +1068,46 @@
         ],
         "49": [
             {
-                "title": "The beauty of CSS mixins",
-                "url": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
-                "domain": "patrickbrosset"
+                "title": "How AI Agents Read and Interact with Your Website",
+                "url": "https://blog.agektmr.com/en/2026/11/ai-agent-web-browsing.html",
+                "domain": "agektmr"
             },
             {
-                "title": "From 61% to 94% Adherence with Modern Web Guidance",
-                "url": "https://developer.chrome.com/blog/mwg-with-internal-component",
-                "domain": "chrome"
+                "title": "Lovable vs Claude Code: what Google's crawl stats show",
+                "url": "https://refineragency.com/insights/lovable-vs-claude-code-crawl-stats",
+                "domain": "refineragency"
             },
             {
-                "title": "Does AI Build Fast Websites?",
-                "url": "https://docs.google.com/presentation/d/1lU6jNl1M4rO2ZK-jSH0Obt7knzNvoZQTKqUNWJ66D-k/edit?usp=sharing",
-                "domain": "google"
+                "title": "The future of web performance",
+                "url": "https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/",
+                "domain": "perfplanet"
             },
             {
-                "title": "Malware Hits Major Brands via Optimizely",
-                "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
-                "domain": "report-uri"
+                "title": "Welcome to the UX Speed Museum",
+                "url": "https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/",
+                "domain": "perfplanet"
+            }
+        ],
+        "50": [
+            {
+                "title": "How AI Agents Read and Interact with Your Website",
+                "url": "https://blog.agektmr.com/en/2026/11/ai-agent-web-browsing.html",
+                "domain": "agektmr"
+            },
+            {
+                "title": "Lovable vs Claude Code: what Google's crawl stats show",
+                "url": "https://refineragency.com/insights/lovable-vs-claude-code-crawl-stats",
+                "domain": "refineragency"
+            },
+            {
+                "title": "The future of web performance",
+                "url": "https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "Welcome to the UX Speed Museum",
+                "url": "https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/",
+                "domain": "perfplanet"
             }
         ]
     }
