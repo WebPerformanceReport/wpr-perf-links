@@ -300,3 +300,9 @@ Each entry highlights relevant articles, tools, case studies, and talks from tru
 - ⚡ [Lovable vs Claude Code: what Google's crawl stats show](https://refineragency.com/insights/lovable-vs-claude-code-crawl-stats) [refineragency]
 - ⚡ [The future of web performance](https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/) [perfplanet]
 - ⚡ [Welcome to the UX Speed Museum](https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/) [perfplanet]
+
+## Week 50
+- ⚡ [Speed in not enough](https://calendar.perfplanet.com/2026/speed-in-not-enough/) [perfplanet]
+- ⚡ [Shopify’s Storefront Renderer rewrite in Rust](https://shopify.engineering/rust) [shopify]
+- ⚡ [Contemporary Web Architecture Guidance](https://infrequently.org/2026/12/contemporary-web-architecture-guidance/) [infrequently]
+- ⚡ [Optimizing for performance in the age of AI](https://www.youtube.com/watch?v=oll6Q_P7j6k) [youtube]

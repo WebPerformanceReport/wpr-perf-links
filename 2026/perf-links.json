@@ -1090,24 +1090,46 @@
         ],
         "50": [
             {
-                "title": "How AI Agents Read and Interact with Your Website",
-                "url": "https://blog.agektmr.com/en/2026/11/ai-agent-web-browsing.html",
-                "domain": "agektmr"
-            },
-            {
-                "title": "Lovable vs Claude Code: what Google's crawl stats show",
-                "url": "https://refineragency.com/insights/lovable-vs-claude-code-crawl-stats",
-                "domain": "refineragency"
-            },
-            {
-                "title": "The future of web performance",
-                "url": "https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/",
+                "title": "Speed in not enough",
+                "url": "https://calendar.perfplanet.com/2026/speed-in-not-enough/",
                 "domain": "perfplanet"
             },
             {
-                "title": "Welcome to the UX Speed Museum",
-                "url": "https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/",
+                "title": "Shopify’s Storefront Renderer rewrite in Rust",
+                "url": "https://shopify.engineering/rust",
+                "domain": "shopify"
+            },
+            {
+                "title": "Contemporary Web Architecture Guidance",
+                "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+                "domain": "infrequently"
+            },
+            {
+                "title": "Optimizing for performance in the age of AI",
+                "url": "https://www.youtube.com/watch?v=oll6Q_P7j6k",
+                "domain": "youtube"
+            }
+        ],
+        "51": [
+            {
+                "title": "Speed in not enough",
+                "url": "https://calendar.perfplanet.com/2026/speed-in-not-enough/",
                 "domain": "perfplanet"
+            },
+            {
+                "title": "Shopify’s Storefront Renderer rewrite in Rust",
+                "url": "https://shopify.engineering/rust",
+                "domain": "shopify"
+            },
+            {
+                "title": "Contemporary Web Architecture Guidance",
+                "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+                "domain": "infrequently"
+            },
+            {
+                "title": "Optimizing for performance in the age of AI",
+                "url": "https://www.youtube.com/watch?v=oll6Q_P7j6k",
+                "domain": "youtube"
             }
         ]
     }
