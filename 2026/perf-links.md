@@ -306,3 +306,9 @@ Each entry highlights relevant articles, tools, case studies, and talks from tru
 - ⚡ [Shopify’s Storefront Renderer rewrite in Rust](https://shopify.engineering/rust) [shopify]
 - ⚡ [Contemporary Web Architecture Guidance](https://infrequently.org/2026/12/contemporary-web-architecture-guidance/) [infrequently]
 - ⚡ [Optimizing for performance in the age of AI](https://www.youtube.com/watch?v=oll6Q_P7j6k) [youtube]
+
+## Week 51
+- ⚡ [Why Isn’t Web Performance as Successful as SEO?](https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/) [perfplanet]
+- ⚡ [Correlation between CrUX ad metrics and advertiser campaign](https://developer.chrome.com/blog/jounce-media-crux-ad-metrics) [chrome]
+- ⚡ [What can AI Link Fetchers Learn from Web Perf?](https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/) [perfplanet]
+- ⚡ [Modern CSS Fixes for Scrollbars](https://debbie.codes/blog/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast) [debbie]

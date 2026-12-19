@@ -1112,24 +1112,46 @@
         ],
         "51": [
             {
-                "title": "Speed Is Not Enough",
-                "url": "https://calendar.perfplanet.com/2026/speed-in-not-enough/",
+                "title": "Why Isn’t Web Performance as Successful as SEO?",
+                "url": "https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/",
                 "domain": "perfplanet"
             },
             {
-                "title": "Shopify’s Storefront Renderer rewrite in Rust",
-                "url": "https://shopify.engineering/rust",
-                "domain": "shopify"
+                "title": "Correlation between CrUX ad metrics and advertiser campaign",
+                "url": "https://developer.chrome.com/blog/jounce-media-crux-ad-metrics",
+                "domain": "chrome"
             },
             {
-                "title": "Contemporary Web Architecture Guidance",
-                "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
-                "domain": "infrequently"
+                "title": "What can AI Link Fetchers Learn from Web Perf?",
+                "url": "https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/",
+                "domain": "perfplanet"
             },
             {
-                "title": "Optimizing for performance in the age of AI",
-                "url": "https://www.youtube.com/watch?v=oll6Q_P7j6k",
-                "domain": "youtube"
+                "title": "Modern CSS Fixes for Scrollbars",
+                "url": "https://debbie.codes/blog/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast",
+                "domain": "debbie"
+            }
+        ],
+        "52": [
+            {
+                "title": "Why Isn’t Web Performance as Successful as SEO?",
+                "url": "https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "Correlation between CrUX ad metrics and advertiser campaign",
+                "url": "https://developer.chrome.com/blog/jounce-media-crux-ad-metrics",
+                "domain": "chrome"
+            },
+            {
+                "title": "What can AI Link Fetchers Learn from Web Perf?",
+                "url": "https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "Modern CSS Fixes for Scrollbars",
+                "url": "https://debbie.codes/blog/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast",
+                "domain": "debbie"
             }
         ]
     }
