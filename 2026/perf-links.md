@@ -312,3 +312,9 @@ Each entry highlights relevant articles, tools, case studies, and talks from tru
 - ⚡ [Correlation between CrUX ad metrics and advertiser campaign](https://developer.chrome.com/blog/jounce-media-crux-ad-metrics) [chrome]
 - ⚡ [What can AI Link Fetchers Learn from Web Perf?](https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/) [perfplanet]
 - ⚡ [Modern CSS Fixes for Scrollbars](https://debbie.codes/blog/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast) [debbie]
+
+## Week 52
+- ⚡ [Debugging CLS with AI agents](https://calendar.perfplanet.com/2026/fix-me-fix-me-not-debugging-cls-with-ai-agents/) [perfplanet]
+- ⚡ [Ghost of the WebPerf past](https://calendar.perfplanet.com/2026/ghost-of-the-webperf-past/) [perfplanet]
+- ⚡ [Web Personalisation above the fold](https://calendar.perfplanet.com/2026/web-personalisation-above-the-fold-without-the-layout-shift-cost/) [perfplanet]
+- ⚡ [The powerful new performance API](https://calendar.perfplanet.com/2026/interaction-contentful-paint/) [perfplanet]

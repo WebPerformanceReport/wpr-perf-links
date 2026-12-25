@@ -1134,24 +1134,46 @@
         ],
         "52": [
             {
-                "title": "Why Isn’t Web Performance as Successful as SEO?",
-                "url": "https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/",
+                "title": "Debugging CLS with AI agents",
+                "url": "https://calendar.perfplanet.com/2026/fix-me-fix-me-not-debugging-cls-with-ai-agents/",
                 "domain": "perfplanet"
             },
             {
-                "title": "Correlation between CrUX ad metrics and advertiser campaign",
-                "url": "https://developer.chrome.com/blog/jounce-media-crux-ad-metrics",
-                "domain": "chrome"
-            },
-            {
-                "title": "What can AI Link Fetchers Learn from Web Perf?",
-                "url": "https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/",
+                "title": "Ghost of the WebPerf past",
+                "url": "https://calendar.perfplanet.com/2026/ghost-of-the-webperf-past/",
                 "domain": "perfplanet"
             },
             {
-                "title": "Modern CSS Fixes for Scrollbars",
-                "url": "https://debbie.codes/blog/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast",
-                "domain": "debbie"
+                "title": "Web Personalisation above the fold",
+                "url": "https://calendar.perfplanet.com/2026/web-personalisation-above-the-fold-without-the-layout-shift-cost/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "The powerful new performance API",
+                "url": "https://calendar.perfplanet.com/2026/interaction-contentful-paint/",
+                "domain": "perfplanet"
+            }
+        ],
+        "53": [
+            {
+                "title": "Debugging CLS with AI agents",
+                "url": "https://calendar.perfplanet.com/2026/fix-me-fix-me-not-debugging-cls-with-ai-agents/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "Ghost of the WebPerf past",
+                "url": "https://calendar.perfplanet.com/2026/ghost-of-the-webperf-past/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "Web Personalisation above the fold",
+                "url": "https://calendar.perfplanet.com/2026/web-personalisation-above-the-fold-without-the-layout-shift-cost/",
+                "domain": "perfplanet"
+            },
+            {
+                "title": "The powerful new performance API",
+                "url": "https://calendar.perfplanet.com/2026/interaction-contentful-paint/",
+                "domain": "perfplanet"
             }
         ]
     }
